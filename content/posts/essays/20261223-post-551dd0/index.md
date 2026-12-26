@@ -16,53 +16,53 @@ draft:  false
 > 原文链接: https://mp.weixin.qq.com/s/GsQerV5gQaOpOp3miNLh-w
 
 ---
-![Image](images/img_001.png)
+![Image](images/img_001.webp)
 
-![Image](images/img_002.png)
+![Image](images/img_002.webp)
 
-![Image](images/img_003.gif)
+![Image](images/img_003.webp)
 
-![Image](images/img_004.png)
+![Image](images/img_004.webp)
 
-![Image](images/img_005.png)
+![Image](images/img_005.webp)
 
-![Image](images/img_006.png)
+![Image](images/img_006.webp)
 
-![Image](images/img_007.gif)
+![Image](images/img_007.webp)
 
-![Image](images/img_008.png)
+![Image](images/img_008.webp)
 
-![Image](images/img_009.png)
+![Image](images/img_009.webp)
 
-![Image](images/img_010.png)
+![Image](images/img_010.webp)
 
 人间随想录
 
 近况与思考
 
-![Image](images/img_011.png)
+![Image](images/img_011.webp)
 
-![Image](images/img_012.png)
+![Image](images/img_012.webp)
 
-![Image](images/img_013.gif)
+![Image](images/img_013.webp)
 
-![Image](images/img_014.png)
+![Image](images/img_014.webp)
 
 ![Image](images/img_015.gif)
 
-![Image](images/img_016.png)
+![Image](images/img_016.webp)
 
-![Image](images/img_017.png)
+![Image](images/img_017.webp)
 
-![Image](images/img_018.png)
+![Image](images/img_018.webp)
 
 PART01
 
 一、关于群体发展的思考
 
-![Image](images/img_019.gif)
+![Image](images/img_019.webp)
 
-![Image](images/img_020.gif)
+![Image](images/img_020.webp)
 
 前几天和一位朋友吃饭聊天，聊到国内现在的大环境。大家普遍觉得压抑难受，但在短时间内又难有出路，于是能苟着大家就也只能继续苟着。席间他问我如何看以后国内群体的发展和路线的问题。我说兄弟这个问题好大我实在没有标准答案。
 
@@ -74,7 +74,7 @@ PART01
 
 - 二来是有意识地推动群体组织架构的扁平化。在此方面，对于群体组织的想象和落地应该是怎样的，以及是否必须要有固定和稳定的场所的问题，可以在大家可以接受的范围内做大幅度调整和修正。我想圈子里现在应该都有了一种很相似的体感，就是大的阵仗和大的地方是越来越难以为继（当然也可能因地和因人群而异）。
 
-![Image](images/img_021.jpeg)
+![Image](images/img_021.webp)
 
 （图片来自网络）
 
@@ -86,9 +86,9 @@ PART01
 
 二、关于智识与信仰的随想
 
-![Image](images/img_022.gif)
+![Image](images/img_022.webp)
 
-![Image](images/img_023.gif)
+![Image](images/img_023.webp)
 
 我的希腊文老师曾对我们一众学生说过（说起我们那一届的学生，大概的画面是这样的：一开始报名希腊文基础班的有30来人；开学摸底考试后刷掉10多人；一周后剩下5人；而我很光荣地成为了这五人中的一人；到最后剩下了两个人跟着又学了几年，好歹算入门和基本掌握了这门古典语言；是的，我的老师他很酷，他会主动劝退他认为不适合继续学习的学生，但诸位放心，我不会）：不着意培养基督徒学者的教育机构是没有未来的。
 
@@ -96,13 +96,13 @@ PART01
 
 今早看到普兰丁格博士（Alvin Plantinga）回家的消息，深感痛惜基督教（乃至“世俗”哲学界/人文科学界）失去了一位巨人。我想，普老师在新教神哲学界的分量，就类似于查尔斯-泰勒（Charles Taylor）老师在公教界的分量吧。我很惭愧，因为直到今天他的代表作《基督教信念的知识保证》（Warranted Christian Belief）我都还没有读过。如果有一天我有了这样的机会，我一定用原文好好读一读他老人家的书。
 
-![Image](images/img_024.jpeg)
+![Image](images/img_024.webp)
 
 说到智识与信仰的关系，以及教会是否真的需要“那么多”的（精通各个知识领域的）学者的问题，我有好些话要说，我相信读者们可能也有好些问题想问，这是极正常的，因为这确实是对不仅是国内也是对普世的群体非常紧要的议题。但今天我们暂不展开，以后有机会再慢慢写。今天我只想指出这么小小的一点，就作罢：
 
 凡是轻看、藐视、或认定智性成长和学术探究与严肃的基督教信仰和群体成熟没有必然和充分关系的信者（群体），往好里说，是极为可惜地自限（自阉？）了自身在祂里面，理论上无可限量的成长潜力（活着就是改变和成长，活着又不愿改变，不如回老家卖红薯）；往坏里说，是两眼睁着看着自己和他人在走向虚空的末路。
 
-![Image](images/img_025.jpeg)
+![Image](images/img_025.webp)
 
 （图片来自网络）
 
@@ -110,14 +110,14 @@ PART01
 
 我画地为牢啊亲爱的肢体！！
 
-![Image](images/img_026.gif)
+![Image](images/img_026.webp)
 
-![Image](images/img_027.png)
+![Image](images/img_027.webp)
 
 （笑了你就输了~）
 
 Happy Advent & merry X'mas ya'll.
 
-![Image](images/img_028.jpeg)
+![Image](images/img_028.webp)
 
 （图片来自网络）

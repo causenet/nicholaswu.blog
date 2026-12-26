@@ -65,7 +65,7 @@ draft:  false
 
 This loss of missionary focus was evident in both Protestant belief systems and practice. Although the Reformation restored much of primitive Christianity（这方面咱得客观地夸一夸，但是不多）, it lost much——particularly in areas of mission. The consequences of this loss of missional focus continue today. ...The church that "reformed" lost touch with the God who sent, and the mission of the church suffered.
 
-![Image](images/img_001.jpeg)
+![Image](images/img_001.webp)
 
 那这咱要咋说呢，也许我们几乎可以这样说，如果在一种非常简单粗暴的意义上，也许更是在祂的眼中，虽然并不完全是这样——所谓宗改所带来的一切的进步和纠正，在与所谓“宗改的教会”在推进使命这件事上的所带来的巨大的退步和反动相比，好像就两两相抵，不剩下什么使人能印象深刻的东西了。
 
