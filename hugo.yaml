@@ -1,0 +1,67 @@
+baseURL: "https://nicholaswu.kuawentrans.com/"
+title: "超新星效应 · SuperNovaEffect"
+copyright: "Copyright © 2026 Nicholas Wu"
+locale: "zh-cn"
+defaultContentLanguage: "zh-cn"
+hasCJKLanguage: true
+enableRobotsTXT: true
+theme: "PaperMod"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  description: "超新星效应 SuperNovaEffect — Nicholas Wu 的个人博客：信仰、智性发展、神学思辨与文化观察。"
+  author: "Nicholas Wu"
+  defaultTheme: auto
+  showReadingTime: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  env: production
+  homeInfoParams:
+    Title: "超新星效应 · SuperNovaEffect"
+    Content: |
+      Nicholas Wu 的独立博客空间<br/>
+      信仰 · 智性发展 · 神学思辨 · 切今之事
+  socialIcons:
+    - name: RSS
+      url: "/index.xml"
+    - name: GitHub
+      url: "https://github.com/causenet/nicholaswu.blog"
+
+menu:
+  main:
+    - identifier: "posts"
+      name: "文章"
+      url: "/posts/"
+      weight: 10
+    - identifier: "categories"
+      name: "专栏"
+      url: "/categories/"
+      weight: 20
+    - identifier: "tags"
+      name: "标签"
+      url: "/tags/"
+      weight: 30
+    - identifier: "about"
+      name: "关于"
+      url: "/about/"
+      weight: 40
+    - identifier: "search"
+      name: "搜索"
+      url: "/search/"
+      weight: 50
+
+outputs:
+  home: [HTML, RSS]
+  section: [HTML, RSS]
+  taxonomy: [HTML, RSS]
+
+services:
+  rss:
+    limit: 30

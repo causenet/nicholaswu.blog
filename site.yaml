@@ -1,0 +1,34 @@
+site:
+  slug: "nicholaswu"
+  title: "超新星效应 · SuperNovaEffect"
+  tagline: "信仰、智性发展、神学思辨与时代观察"
+  domain: "nicholaswu.kuawentrans.com"
+  author: "Nicholas Wu"
+
+wechat:
+  account_name: "超新星效应SuperNovaEffect"
+  own_biz_ids:
+    - "MzkxNDcyNzUwNg=="
+  own_accounts:
+    - "超新星效应SuperNovaEffect"
+    - "Nicholas有趣心灵"
+  footer_markers:
+    - "版权所有，未经许可"
+    - "长按二维码关注"
+  default_folder: "essays"
+  default_slug_prefix: "post"
+  default_categories: ["思辨随笔"]
+  default_tags: ["随笔", "思考"]
+  columns:
+    - name: "切今之事"
+      pattern: "切今之事"
+      folder: "current"
+      slug_prefix: "current"
+      categories: ["切今之事"]
+      tags: ["切今之事", "神学思辨", "教会"]
+    - name: "圣诞与节期"
+      pattern: "圣诞|复活节"
+      folder: "essays"
+      slug_prefix: "essay"
+      categories: ["思辨随笔"]
+      tags: ["思辨随笔", "智性发展", "信仰"]

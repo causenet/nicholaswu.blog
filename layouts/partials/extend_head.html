@@ -1,0 +1,29 @@
+{{- /* Non-blocking Noto Serif SC webfont (instant fallback to Songti SC / SimSun) */ -}}
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap" media="print" onload="this.media='all'">
+
+{{- if .IsPage }}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    var bar = document.createElement("div");
+    bar.id = "reading-progress";
+    document.body.prepend(bar);
+
+    function updateProgress() {
+        var doc = document.documentElement;
+        var scrollTop = doc.scrollTop || document.body.scrollTop;
+        var scrollHeight = doc.scrollHeight - doc.clientHeight;
+        var pct = scrollHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / scrollHeight) * 100)) : 0;
+        bar.style.width = pct + "%";
+    }
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+
+    var firstQuote = document.querySelector(".post-content > blockquote:first-of-type");
+    if (firstQuote && (firstQuote.textContent.indexOf("公众号:") !== -1 || firstQuote.textContent.indexOf("原文链接:") !== -1)) {
+        firstQuote.classList.add("wechat-source-meta");
+    }
+});
+</script>
+{{- end }}

@@ -1,0 +1,30 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info editorial-hero">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content">
+        {{ .Content | markdownify }}
+    </div>
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+
+<section class="featured-columns" aria-label="精选专栏">
+    <div class="featured-columns-header">
+        <h2 class="featured-columns-title">精选专栏</h2>
+        <a class="featured-columns-more" href="{{ "categories/" | relURL }}">全部分类 →</a>
+    </div>
+    <div class="columns-grid columns-grid-2">
+        <a class="column-card" href="{{ "categories/切今之事/" | relURL }}">
+            <span class="column-card-name">切今之事</span>
+            <span class="column-card-desc">教会、神学与时代议题的深度对话</span>
+        </a>
+        <a class="column-card" href="{{ "categories/思辨随笔/" | relURL }}">
+            <span class="column-card-name">思辨随笔</span>
+            <span class="column-card-desc">信仰、智性发展与文化观察</span>
+        </a>
+    </div>
+</section>
+{{- end -}}

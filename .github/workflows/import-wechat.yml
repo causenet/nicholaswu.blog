@@ -1,0 +1,49 @@
+name: Import WeChat Article or Album
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'WeChat article URL (mp.weixin.qq.com/s/...) or Album URL (mp/appmsgalbum...)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout blog repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install dependencies (Python + zbarimg)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq zbar-tools
+          pip install -q requests pyyaml Pillow
+
+      - name: Fetch latest wechat2hugo engine
+        run: |
+          mkdir -p /tmp/w2h
+          curl -sSL https://raw.githubusercontent.com/causenet/blog/main/tools/wechat2hugo/wechat2hugo.py -o /tmp/w2h/wechat2hugo.py
+          curl -sSL https://raw.githubusercontent.com/causenet/blog/main/tools/wechat2hugo/wechat_links_tool.py -o /tmp/w2h/wechat_links_tool.py
+
+      - name: Import WeChat article(s)
+        run: |
+          python3 /tmp/w2h/wechat2hugo.py --site-config ./site.yaml --repo . "${{ inputs.url }}"
+
+      - name: Commit and push imported posts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add content/posts/ known_wechat_links.yaml missing_wechat_links.txt 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "feat: import WeChat post(s) via workflow"
+            git push origin main
+          else
+            echo "No new articles to commit."
+          fi
