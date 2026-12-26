@@ -34,7 +34,7 @@ jobs:
 
       - name: Import WeChat article(s)
         run: |
-          python3 /tmp/w2h/wechat2hugo.py --site-config ./site.yaml --repo . "${{ inputs.url }}"
+          python3 /tmp/w2h/wechat2hugo.py --site-config ./site.yaml --repo . --update ${{ inputs.url }}
 
       - name: Commit and push imported posts
         run: |
