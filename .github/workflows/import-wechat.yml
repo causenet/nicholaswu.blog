@@ -33,8 +33,17 @@ jobs:
           curl -sSL https://raw.githubusercontent.com/causenet/blog/main/tools/wechat2hugo/wechat_links_tool.py -o /tmp/w2h/wechat_links_tool.py
 
       - name: Import WeChat article(s)
+        env:
+          INPUT_URL: ${{ inputs.url }}
         run: |
-          python3 /tmp/w2h/wechat2hugo.py --site-config ./site.yaml --repo . --update ${{ inputs.url }}
+          python3 - <<'PY'
+          import os, subprocess, sys
+          urls = [u.strip() for u in os.environ.get("INPUT_URL", "").split() if u.strip()]
+          if not urls:
+              sys.exit("No URL provided")
+          cmd = [sys.executable, "/tmp/w2h/wechat2hugo.py", "--site-config", "./site.yaml", "--repo", ".", "--update", *urls]
+          sys.exit(subprocess.call(cmd))
+          PY
 
       - name: Commit and push imported posts
         run: |
