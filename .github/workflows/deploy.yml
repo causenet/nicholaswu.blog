@@ -40,4 +40,4 @@ jobs:
           rsync -avz --delete \
             --chmod=Du=rwx,Dg=rx,Do=rx,Fu=rw,Fg=r,Fo=r \
             -e "ssh -p 22222 -i ~/.ssh/id_ed25519" \
-            ./public/ "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:/var/www/sites/nicholaswu/"
+            ./public/ "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:"
