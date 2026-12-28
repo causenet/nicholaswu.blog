@@ -2,7 +2,7 @@
 title: '人间片段 （五）'
 date: 2026-12-22T10:26:54+08:00
 author: Nicholas Wu
-description: '关于信仰的命脉 我们信仰的命脉不是组织架构，也不是某种fancy流派的神学体系，而是坦诚和诚实。持守诚实，拥有一切；失去坦诚，失去一切。 有很多人的安全感和确据建立在某种形态的架构上，以及在这些架构中居于高位的某些人身上。但他们最后会惊愕地发现当残酷的利益的现实冲击到来时，架构既救不了他们，身具要职…'
+description: '🎵 音乐：O Come O Come Emanuel - Wells Cathedral Choir（前往微信原文收听） 关于信仰的命脉 我们信仰的命脉不是组织架构，也不是某种fancy流派的神学体系，而是坦诚和诚实。持守诚实，拥有一切；失去坦诚，失去一切。 有很多人的安全感和确据建立在某种形态的架…'
 categories:
   - 人间片段
 tags:
@@ -24,6 +24,8 @@ draft: false
 ![Image](images/img_004.webp)
 
 ![Image](images/img_005.webp)
+
+> 🎵 音乐：O Come O Come Emanuel - Wells Cathedral Choir（[前往微信原文收听](/posts/essays/20261222-post-03402d/)）
 
 ![Image](images/img_006.webp)
 

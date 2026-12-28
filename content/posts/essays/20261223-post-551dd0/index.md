@@ -1,13 +1,13 @@
 ---
-title:  '人间片段 （六）'
+title: '人间片段 （六）'
 date: 2026-12-23T11:31:12+08:00
 author: Nicholas Wu
-description: '人间随想录 近况与思考 PART01 一、关于群体发展的思考 前几天和一位朋友吃饭聊天，聊到国内现在的大环境。大家普遍觉得压抑难受，但在短时间内又难有出路，于是能苟着大家就也只能继续苟着。席间他问我如何看以后国内群体的发展和路线的问题。我说兄弟这个问题好大我实在没有标准答案。 你知道我也是在圈子里混…'
+description: '人间随想录 近况与思考 🎵 音乐：Joy to the World - Joy to the World - Vienna Boys Choir（前往微信原文收听） PART01 一、关于群体发展的思考 前几天和一位朋友吃饭聊天，聊到国内现在的大环境。大家普遍觉得压抑难受，但在短时间内又难有出路，于…'
 categories:
- - 人间片段
+  - 人间片段
 tags:
- - 人间片段
-draft:  false
+  - 人间片段
+draft: false
 ---
 
 > 公众号: 超新星效应SuperNovaEffect
@@ -54,6 +54,8 @@ draft:  false
 ![Image](images/img_017.webp)
 
 ![Image](images/img_018.webp)
+
+> 🎵 音乐：Joy to the World - Joy to the World - Vienna Boys Choir（[前往微信原文收听](/posts/essays/20261223-post-551dd0/)）
 
 PART01
 
@@ -120,3 +122,7 @@ Happy Advent & merry X'mas ya'll.
 ![Image](images/img_028.webp)
 
 （图片来自网络）
+
+![Image](images/img_029.webp)
+
+![Image](images/img_030.webp)
