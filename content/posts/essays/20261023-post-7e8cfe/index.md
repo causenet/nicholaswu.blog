@@ -75,7 +75,7 @@ draft: false
 
 （本文部分灵感和措辞来自Rapper“上饶天选之子”的作品《废话说唱》）
 
-> 🎵 音乐：废话说唱 - 上饒天選之子（[前往微信原文收听](/posts/essays/20261023-post-7e8cfe/)）
+> 🎵 音乐：废话说唱 - 上饒天選之子（[前往微信原文收听](https://mp.weixin.qq.com/s/VwTGCq7fWDRW3bsW31Q02Q)）
 
 ![Image](images/img_004.webp)
 
