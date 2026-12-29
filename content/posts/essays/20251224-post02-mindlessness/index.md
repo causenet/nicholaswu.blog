@@ -55,9 +55,9 @@ CCE在最初被“引进”国内时，是以几乎举全宗派之力、再加�
 
 是的，我们不仅需要常常省思我们所接受的传统，我们还需要在此基础上进行更为深刻和更有产出力的“元思考”。来一起学点教育哲学吧。有兴趣报名参加年初课程的朋友，请加文末我的微信，费用998元 / 人 / 季度。明年1月6号晚开班。。
 
-[又双开课啦！！！这次我们直接上教育原版经典](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247485735&idx=1&sn=49d7638325e187ca08f5ce4b58f1c0dd&scene=21#wechat_redirect)
+[又双开课啦！！！这次我们直接上教育原版经典](/posts/essays/20251201-class-begins-this-time/)
 
-[读点原典吧！（1）| 我们如何拥有一种完整的知识？](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247485834&idx=1&sn=dc3395d8ea970bbbe3219ee44b4ed149&scene=21#wechat_redirect)
+[读点原典吧！（1）| 我们如何拥有一种完整的知识？](/posts/essays/20251215-post01/)
 
 Dr. Knight，在“致读者”部分，又这样说了：
 
