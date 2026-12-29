@@ -17,7 +17,7 @@ draft: false
 ---
 纽毕真主教《上帝家里的人》的序言部分，请戳这里：
 
-[Leslie Newbigin - The Household Of God |（2）绪论：重寻一种真正大公的视野](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247486115&idx=1&sn=c6cbbd9a97aaea213394bacc3b7ae6d7&scene=21#wechat_redirect)
+[Leslie Newbigin - The Household Of God |（2）绪论：重寻一种真正大公的视野](/posts/essays/20260202-post02-leslie-newbigin-the/)
 
 昨天的内容，因为“小编”编辑不慎，导致重复了后面一部分的要点（实际上是遗失了，因为当我尝试复原的时候，平台告诉我今日可修改内容已经达到上限），现在我将其补全，如下。
 
