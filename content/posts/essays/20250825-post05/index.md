@@ -41,23 +41,23 @@ draft: false
 
 如果想要读娱乐色彩多一些（说到娱乐，我是认真的）的教育文字，请戳这个系列：
 
-[C教大揭秘：Education，所为何事？](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483894&idx=1&sn=e3feb2098d12b9f1500ee353b8a60c97&scene=21#wechat_redirect)
+[C教大揭秘：Education，所为何事？](/posts/essays/20240814-c-education/)
 
-[C教大揭秘（2）：faith问题？教学问题？还是专业问题？](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483899&idx=1&sn=ea31f245cff01f60d143bff950a33248&scene=21#wechat_redirect)
+[C教大揭秘（2）：faith问题？教学问题？还是专业问题？](/posts/essays/20240817-post02-c-faith/)
 
-[C教大揭秘（3）：大俗大雅，雅俗共赏](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483906&idx=1&sn=77ebeb6f35f5383dcbaf652cee2e2ab4&scene=21#wechat_redirect)
+[C教大揭秘（3）：大俗大雅，雅俗共赏](/posts/essays/20240822-post03-c/)
 
-[C教大揭秘（4）：帝国魅影](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483916&idx=1&sn=ed57beb95680daad5569ddb1dabb2dc5&scene=21#wechat_redirect)
+[C教大揭秘（4）：帝国魅影](/posts/essays/20240823-post04-c/)
 
-[C教大揭秘（5）：What about purpose then?](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483924&idx=1&sn=a1e57b1277aaf7f9f50de4d1ce604a4d&scene=21#wechat_redirect)
+[C教大揭秘（5）：What about purpose then?](/posts/essays/20240824-post05-c-what-about/)
 
-[C教大揭秘（6）：一种没有你的教育](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483941&idx=1&sn=4cbcc1c9c4459fa5be01873395bc5065&scene=21#wechat_redirect)
+[C教大揭秘（6）：一种没有你的教育](/posts/essays/20240827-post06-c/)
 
-[C教大揭秘（7）：共同体支持](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483946&idx=1&sn=1e34871f9f2e22bb62cb8d1e451e5088&scene=21#wechat_redirect)
+[C教大揭秘（7）：共同体支持](/posts/essays/20240830-post07-c/)
 
-[C教大揭秘（8）：美妙的张力](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483959&idx=1&sn=c9f064ea9b50234c9a531404d34036c6&scene=21#wechat_redirect)
+[C教大揭秘（8）：美妙的张力](/posts/essays/20240902-post08-c/)
 
-[C教大揭秘（终）I 崭新的地平线](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483977&idx=1&sn=df83baa75af5068b1cf343b65d5c18cb&scene=21#wechat_redirect)
+[C教大揭秘（终）I 崭新的地平线](/posts/essays/20240903-c-i/)
 
 而今天我想继续聊聊之前断更了一段时间的一个系列，就是探讨一下群体生活中的所谓“圣愚”（holy fool(s)，这个词并没有任何的讽刺的含义，因为这个“愚”是“圣”的）现象。
 
@@ -65,8 +65,8 @@ draft: false
 
 与此议题有些关联的，我从阅读荷兰思想家巴文克（Herman Bavinck）来稍微省思国内之属灵及思想传统的文字，可以戳这里：
 
-[土味儿Bavinck（1）：此世？他世？Tension, struggling, & peace in Him.](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247483954&idx=1&sn=b69a1f0062862f824af53dc2a3badcaa&scene=21#wechat_redirect)
+[土味儿Bavinck（1）：此世？他世？Tension, struggling, & peace in Him.](/posts/essays/20240830-post01-bavinck-tension-struggling/)
 
-[土味儿Bavinck（2）：作为世界观的基要主义](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484234&idx=1&sn=9078feffb339f71c172d6dc86a8ed8f4&scene=21#wechat_redirect)
+[土味儿Bavinck（2）：作为世界观的基要主义](/posts/essays/20241019-post02-bavinck/)
 
 正文内容，请点击“阅读原文”。
