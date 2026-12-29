@@ -19,7 +19,7 @@ draft: false
 
 纽毕真与WCC的创立背景
 
-纽毕真主教，作为20世纪世界级基督教范围内具有深远意义的“普世教会合一运动”（The Ecumenical Movement）的发起人和重要参与者，也参与了同时期另一个具有普世影响力的组织的建立，即国际宣教协会（International Missionary Council），成功推动两个颇有渊源的机构在1962年的合并（后仍称为WCC），并当选合并后之新机构的副秘书长。关于纽主教的具体生平和背景介绍，请戳这里[Newbigin, Missional Movement & The Chinese Churches (1)](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484382&idx=1&sn=d913db24f3c3513eb07f94453c148712&scene=21#wechat_redirect)
+纽毕真主教，作为20世纪世界级基督教范围内具有深远意义的“普世教会合一运动”（The Ecumenical Movement）的发起人和重要参与者，也参与了同时期另一个具有普世影响力的组织的建立，即国际宣教协会（International Missionary Council），成功推动两个颇有渊源的机构在1962年的合并（后仍称为WCC），并当选合并后之新机构的副秘书长。关于纽主教的具体生平和背景介绍，请戳这里[Newbigin, Missional Movement & The Chinese Churches (1)](/posts/essays/20250117-post01-newbigin-missional-movement/)
 
 至于纽主教为何要极力推动两大世界性基督教机构的合并，我们还是听他自己怎么说吧：
 

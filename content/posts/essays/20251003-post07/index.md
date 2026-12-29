@@ -43,12 +43,12 @@ James Edward Lesslie Newbigin (8 December 1909 – 30 January 1998) was a Britis
 
 我对Bishop Leslie Newbigin更为全面和学术的介绍，请戳这里：
 
-[Newbigin, Missional Movement & The Chinese Churches (1)](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484382&idx=1&sn=d913db24f3c3513eb07f94453c148712&scene=21#wechat_redirect)
+[Newbigin, Missional Movement & The Chinese Churches (1)](/posts/essays/20250117-post01-newbigin-missional-movement/)
 
-[Newbigin, Missional Movement & The Chinese Churches (2)](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484382&idx=2&sn=b89eb7c6815e6b1c4f2383c876b381d3&scene=21#wechat_redirect)
+[Newbigin, Missional Movement & The Chinese Churches (2)](/posts/essays/20250117-post02-newbigin-missional-movement/)
 
-[Newbigin, Missional Movement & The Chinese Churches (3)](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484391&idx=1&sn=15ab327dffcee82fa4b6836a51cc2106&scene=21#wechat_redirect)
+[Newbigin, Missional Movement & The Chinese Churches (3)](/posts/essays/20250118-post03-newbigin-missional-movement/)
 
-[Newbigin, Missional Movement & The Chinese Churches ( End )](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484395&idx=1&sn=051ab651bf89003ffa506b2f27a2afb4&scene=21#wechat_redirect)
+[Newbigin, Missional Movement & The Chinese Churches ( End )](/posts/essays/20250118-newbigin-missional-movement-the/)
 
 往期书评：
