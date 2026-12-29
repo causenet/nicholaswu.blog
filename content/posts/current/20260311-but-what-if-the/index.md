@@ -17,7 +17,7 @@ draft:  false
 > 原文链接: http://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247486452&idx=1&sn=ae463f7380afb685fc28f449566b6c08&chksm=c168bcc9f61f35df88a885da9c701470511089fcabd56afd5b463b48feb22eb4119fc76e8259#rd
 
 ---
-近来与神学英语[开课啦！| 好玩的教育（哲）学 和（神学）英语](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247485256&idx=1&sn=b907d89c71a6b010d1fb3e65a60969cf&scene=21#wechat_redirect)的同学们悦读纽毕真的经典The Household of God——所谓独乐乐不如众乐乐——突然想到一个有趣的问题：
+近来与神学英语[开课啦！| 好玩的教育（哲）学 和（神学）英语](/posts/essays/20251007-class-begins-fun-education/)的同学们悦读纽毕真的经典The Household of God——所谓独乐乐不如众乐乐——突然想到一个有趣的问题：
 
 当今国内教圈纷繁复杂之乱象之根源（属灵虐待、心理操控、山头主义、部落心态、道德审判、教育狂潮、走线圈地...and you name it.）究竟何在？
 

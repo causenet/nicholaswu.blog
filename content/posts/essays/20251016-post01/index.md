@@ -85,9 +85,9 @@ Oh no!! 所以这一切看起来没有啥问题但是又让人持续抓狂的现
 
 另一种可能的观点是，就像巴文克（Herman Bavinck）那样，爽快地承认，我们作为信者，和所有不信的朋友，都活在同一个Kosmos的界域里面。
 
-[也是书评（9）| 保守是不可能保守的，自由可以是很自由的](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247485267&idx=1&sn=23ff23d6b4f03f4c9d0f31e7dce648f0&scene=21#wechat_redirect)
+[也是书评（9）| 保守是不可能保守的，自由可以是很自由的](/posts/essays/20251009-post09/)
 
-[也是书评（8）| 再完整的世界观也架不住白描的现实，但可以很自洽](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247485220&idx=1&sn=8b6d920ae445a96e4316d29f279de09c&scene=21#wechat_redirect)
+[也是书评（8）| 再完整的世界观也架不住白描的现实，但可以很自洽](/posts/essays/20251004-post08/)
 
 “我们”，和“他们”，都同享在本质上一样的、同一个时空，和其中一切的悲欢离合。我们彼此的不同，主要不是活在不同界域之中的不同，而是在神学身份和永恒处境上的不同。
 
