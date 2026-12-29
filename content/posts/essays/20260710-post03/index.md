@@ -17,9 +17,9 @@ draft: false
 ---
 承蒙大家捧场，前两篇阅读量不错，不晓得有没有成为爆款系列的潜力，且读且珍惜。
 
-[你讲我听，你听我讲（1）| 当我们在讨论preaching的时候，我们在讨论什么](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247487184&idx=1&sn=7b57fc37a5e108dd1076f2dacf495260&scene=21#wechat_redirect)
+[你讲我听，你听我讲（1）| 当我们在讨论preaching的时候，我们在讨论什么](/posts/essays/20260707-post01-preaching/)
 
-[你讲我听，你听我讲（2）| 不要模仿清教徒，不要模仿清教徒，不要模仿清教徒](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247487191&idx=1&sn=bace266d7c752db0cb5cae8c0e2ed204&scene=21#wechat_redirect)
+[你讲我听，你听我讲（2）| 不要模仿清教徒，不要模仿清教徒，不要模仿清教徒](/posts/essays/20260708-post02/)
 
 我越来越认为，在讲道的实践里面，技巧——无论何种意义上和方面的技巧——都是最不重要的东西。因为技巧是这样的东西，它只有在实践者能够彻底诚实面对自己的内心和听众的内心的时候，才能发挥出正常的功效。否则技巧会成为伪善的帮凶和空洞的延伸。
 

@@ -17,9 +17,9 @@ draft: false
 ---
 正如我在本系列前几篇谈到的，我认为许多的讲台表现差强人意的一个原因，是因为讲者不敢诚实地面对自己，因此也不太敢诚实地面对听众。另外还有试图盲目模仿不适合自己和听众的风格和一些传统的问题。
 
-[你讲我听，你听我讲（1）| 当我们在讨论preaching的时候，我们在讨论什么](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247487184&idx=1&sn=7b57fc37a5e108dd1076f2dacf495260&scene=21#wechat_redirect)
+[你讲我听，你听我讲（1）| 当我们在讨论preaching的时候，我们在讨论什么](/posts/essays/20260707-post01-preaching/)
 
-[你讲我听，你听我讲（2）| 不要模仿清教徒，不要模仿清教徒，不要模仿清教徒](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247487191&idx=1&sn=bace266d7c752db0cb5cae8c0e2ed204&scene=21#wechat_redirect)
+[你讲我听，你听我讲（2）| 不要模仿清教徒，不要模仿清教徒，不要模仿清教徒](/posts/essays/20260708-post02/)
 
 [你讲我听，你听我讲（3）| 讲道的真正革命，从讲者内心开始；讲者的内心，从真实开始](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247487198&idx=1&sn=9cdd9929ff7fc6e6013eb957d3d9d606&scene=21#wechat_redirect)
 
