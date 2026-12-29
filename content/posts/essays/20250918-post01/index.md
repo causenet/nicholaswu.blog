@@ -25,17 +25,17 @@ draft: false
 
 更为理论层面的探讨，请参考本人以前发过的系列。这个系列包括对某种类型的完全抗拒和否认非基督教知识有效性的观念的驳斥，在此不赘。
 
-[中国好教育（1）：当我们聊教育的时候，我们在聊什么](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484562&idx=1&sn=cac59ea6073697d2abbd647f26b9dd1d&scene=21#wechat_redirect)
+[中国好教育（1）：当我们聊教育的时候，我们在聊什么](/posts/essays/20250325-post01/)
 
-[中国好教育（2）：机构的教育，教育的机构](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484567&idx=1&sn=e1b15f1b764be2c0463ecfff6d6a38a0&scene=21#wechat_redirect)
+[中国好教育（2）：机构的教育，教育的机构](/posts/essays/20250326-post02/)
 
-[中国好教育（3）：在家不能解决所有问题，但是很有趣](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484573&idx=1&sn=6c0aa7a88597cebb057a3714e6227972&scene=21#wechat_redirect)
+[中国好教育（3）：在家不能解决所有问题，但是很有趣](/posts/essays/20250327-post03/)
 
-[中国好教育（4）：得国之前先克己](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484582&idx=1&sn=0ad0d0a8d9f71e37e67f05deef383c58&scene=21#wechat_redirect)
+[中国好教育（4）：得国之前先克己](/posts/essays/20250328-post04/)
 
-[中国好教育（5）：克己之前先舍己](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484582&idx=2&sn=4736a44666b2a7e737d945f951e4032a&scene=21#wechat_redirect)
+[中国好教育（5）：克己之前先舍己](/posts/essays/20250328-post05/)
 
-[中国好教育（终）：当下捉襟见肘，未来无限精彩](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484587&idx=1&sn=a76dd20b346190c12094e181b8a00ee9&scene=21#wechat_redirect)
+[中国好教育（终）：当下捉襟见肘，未来无限精彩](/posts/essays/20250329-good-education-in-china/)
 
 就本人粗鄙狭隘的所见所闻，国内C教（无论何种形式）仍处于在观念和材料上的舶来阶段，若要生根结果，仍待时日。
 

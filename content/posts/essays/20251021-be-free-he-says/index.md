@@ -35,7 +35,7 @@ draft: false
 
 前几天的教育文章得到朋友们的错爱，无意中成了重庆即将脱夏入秋之际的爆款，对此我的心情是有些复杂的。
 
-[一篇文章说清楚教育路径选择难题](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484796&idx=1&sn=8217886bf2b0e10e83bc51413a33fae0&scene=21#wechat_redirect)
+[一篇文章说清楚教育路径选择难题](/posts/essays/20250820-an-article-explains-clearly/)
 
 一方面，我期待此文的热度可以像前一阵南方某所著名大学的事件，就像重庆的天气那样持续地火热下去（毕竟大家关注的都是教育的议题）。
 
@@ -45,17 +45,17 @@ draft: false
 
 如果还有对我的一些零碎之教育观点有兴趣了解的朋友，可以参考下列几篇较为学术的文字，曾作为专文形式发表在《福音与当代中国》杂志上：
 
-[中国好教育（1）：当我们聊教育的时候，我们在聊什么](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484562&idx=1&sn=cac59ea6073697d2abbd647f26b9dd1d&scene=21#wechat_redirect)
+[中国好教育（1）：当我们聊教育的时候，我们在聊什么](/posts/essays/20250325-post01/)
 
-[中国好教育（2）：机构的教育，教育的机构](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484567&idx=1&sn=e1b15f1b764be2c0463ecfff6d6a38a0&scene=21#wechat_redirect)
+[中国好教育（2）：机构的教育，教育的机构](/posts/essays/20250326-post02/)
 
-[中国好教育（3）：在家不能解决所有问题，但是很有趣](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484573&idx=1&sn=6c0aa7a88597cebb057a3714e6227972&scene=21#wechat_redirect)
+[中国好教育（3）：在家不能解决所有问题，但是很有趣](/posts/essays/20250327-post03/)
 
-[中国好教育（4）：得国之前先克己](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484582&idx=1&sn=0ad0d0a8d9f71e37e67f05deef383c58&scene=21#wechat_redirect)
+[中国好教育（4）：得国之前先克己](/posts/essays/20250328-post04/)
 
-[中国好教育（5）：克己之前先舍己](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484582&idx=2&sn=4736a44666b2a7e737d945f951e4032a&scene=21#wechat_redirect)
+[中国好教育（5）：克己之前先舍己](/posts/essays/20250328-post05/)
 
-[中国好教育（终）：当下捉襟见肘，未来无限精彩](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484587&idx=1&sn=a76dd20b346190c12094e181b8a00ee9&scene=21#wechat_redirect)
+[中国好教育（终）：当下捉襟见肘，未来无限精彩](/posts/essays/20250329-good-education-in-china/)
 
 而今天，我想继续聊聊之前断更了一段时间的一个系列，就是探讨一下群体生活中的所谓“圣愚”（holy fool(s)，这个词并没有任何的讽刺的含义，因为这个“愚”是“圣”的）现象。
 

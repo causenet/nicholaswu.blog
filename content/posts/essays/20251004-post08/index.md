@@ -59,7 +59,7 @@ Fundamentalism这个词（或者我们在其之前加上一个Chinese），及�
 
 [圣愚记（4）：认知洁癖、多元主义和真正的自由](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484229&idx=1&sn=9fdafc898ec368fb7c31d0096fe98b20&scene=21#wechat_redirect)
 
-[圣愚记（5）：健康的边界感乃幸福之源](https://mp.weixin.qq.com/s?__biz=MzkxNDcyNzUwNg==&mid=2247484823&idx=1&sn=507b4b940123c87bed7b0b51ad74f8e4&scene=21#wechat_redirect)
+[圣愚记（5）：健康的边界感乃幸福之源](/posts/essays/20250825-post05/)
 
 我们群体的这些特质，在我读欧陆传统的思想家，诸如巴文克君的过程中，更是深有感触和玩味。华人群体之看重实际，轻忽学术；看重果效，轻忽思辨；“事工导向”之风横行，而深入反省和建构体系之能力孱弱，实在是为我们的群体生活带来了许多的痛苦、伤害和遗憾。
 
